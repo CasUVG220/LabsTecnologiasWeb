@@ -1,0 +1,22 @@
+.choice-btn {
+  display: inline-block;
+  padding: 1rem 2rem;
+  background: var(--color-primary);
+  color: white;
+  text-decoration: none;
+  border-radius: var(--radius-md);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.choice-btn:hover {
+  background: var(--color-secondary);
+  transform: translateY(-4px);
+}
+
+.choice-btn:active {
+  transform: scale(0.95);
+}
+
+.choice-btn:focus-visible {
+  outline: 3px solid var(--color-secondary);
+}

@@ -1,0 +1,45 @@
+:root {
+  /* Paleta principal */
+  --color-primary: #8b0000;
+  --color-secondary: #c9a227;
+  --color-background: #0f0f0f;
+  --color-surface: #1c1c1c;
+  --color-text: #f5f5f5;
+
+  /* Estados narrativos */
+  --state-start: #1e3a5f;
+  --state-decision: #5f1e3a;
+  --state-ending: #1e5f3a;
+
+  /* Tipografía */
+  --font-primary: 'Cinzel', serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Espaciado y bordes */
+  --spacing-lg: 2rem;
+  --spacing-md: 1rem;
+  --radius-md: 12px;
+}
+
+.hero-start {
+  background: var(--state-start);
+  padding: 2rem;
+  text-align: center;
+}
+
+.hero-decision {
+  background: var(--state-decision);
+  padding: 2rem;
+  text-align: center;
+}
+
+.hero-ending {
+  background: var(--state-ending);
+  padding: 2rem;
+  text-align: center;
+}
+
+.subtitle {
+  opacity: 0.8;
+  font-size: 1.2rem;
+}
