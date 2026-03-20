@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Perfil</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="titulo">Perfil de Usuario</h1>
+    <p class="subtitulo">GitHub API</p>
+
+    <button id="btn">Cargar usuario</button>
+    <p id="mensaje"></p>
+
+    <div id="tarjeta">
+      <div class="perfil-header">
+        <img id="avatar" src="" alt="Avatar del usuario" />
+        <div class="perfil-info">
+          <h2 id="nombre">—</h2>
+          <p id="usuario">@—</p>
+        </div>
+      </div>
+
+      <div class="campos">
+        <div class="campo">
+          <span class="campo-key">Email</span>
+          <span id="email" class="campo-val">—</span>
+        </div>
+        <div class="campo">
+          <span class="campo-key">Ciudad</span>
+          <span id="ciudad" class="campo-val">—</span>
+        </div>
+      </div>
+
+      <div class="etiquetas-seccion">
+        <p class="etiquetas-titulo">Tecnologías</p>
+        <div id="etiquetas"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

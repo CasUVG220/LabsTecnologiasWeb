@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1e1e1e;
+  color: #e0e0e0;
+  font-family: Arial, sans-serif;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+}
+
+h1 {
+  font-size: 1.4rem;
+  margin-bottom: 4px;
+}
+
+.subtitulo {
+  font-size: 0.8rem;
+  color: #888;
+  margin-bottom: 20px;
+}
+
+#btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #3a3a3a;
+  color: #e0e0e0;
+  border: 1px solid #555;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+#btn:hover {
+  background-color: #4a4a4a;
+}
+
+#btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+#mensaje {
+  font-size: 0.8rem;
+  color: #888;
+  min-height: 18px;
+  margin-bottom: 12px;
+}
+
+#mensaje.error {
+  color: #e05555;
+}
+
+#tarjeta {
+  display: none;
+  background-color: #2a2a2a;
+  border: 1px solid #3a3a3a;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.perfil-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #3a3a3a;
+}
+
+#avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+#nombre {
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+#usuario {
+  font-size: 0.8rem;
+  color: #888;
+  margin-top: 4px;
+}
+
+.campos {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.campo {
+  display: flex;
+  gap: 10px;
+}
+
+.campo-key {
+  font-size: 0.75rem;
+  color: #888;
+  min-width: 55px;
+  text-transform: uppercase;
+}
+
+.campo-val {
+  font-size: 0.85rem;
+}
+
+.etiquetas-titulo {
+  font-size: 0.75rem;
+  color: #888;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+#etiquetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.etiqueta {
+  font-size: 0.75rem;
+  padding: 3px 10px;
+  background-color: #3a3a3a;
+  border: 1px solid #555;
+  border-radius: 4px;
+  color: #ccc;
+}
